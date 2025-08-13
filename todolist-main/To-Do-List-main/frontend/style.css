@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Press+Start+2P&display=swap');
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  color: #e0dfe7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #1e1b29, #2f2b42);
+}
+
+.container {
+  background: rgba(30, 27, 41, 0.9);
+  border-radius: 15px;
+  padding: 30px 35px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 0 20px rgba(108, 92, 231, 0.5);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+h1 {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 2rem;
+  color: #a29bfe;
+  text-align: center;
+  margin: 0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input {
+  padding: 12px 15px;
+  font-size: 1rem;
+  border-radius: 12px;
+  border: 2px solid #443c68;
+  background: #2f2b42;
+  color: #ddd;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input::placeholder {
+  color: #a299b0;
+  font-style: italic;
+}
+
+input:focus {
+  outline: none;
+  border-color: #6c5ce7;
+  box-shadow: 0 0 12px #6c5ce7;
+}
+
+button {
+  background: #6c5ce7;
+  color: #f0e9ff;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: #4834d4;
+  transform: scale(1.05);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+li {
+  background: #3a3561cc;
+  padding: 14px 18px;
+  border-radius: 12px;
+  color: #dcd6f7;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.3s ease;
+}
+
+li:hover {
+  background: #504a9ecc;
+}
+
+li.completed {
+  text-decoration: line-through;
+  color: #9999aa;
+  opacity: 0.7;
+}
+
+.actions button {
+  background: transparent;
+  border: none;
+  color: #a29bfe;
+  cursor: pointer;
+  font-weight: 700;
+  margin-left: 10px;
+  transition: color 0.3s ease;
+}
+
+.actions button:hover {
+  color: #d6caff;
+}
+
+/* Scrollbar simples para WebKit */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #2e2a3d;
+  border-radius: 12px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #6c5ce7cc;
+  border-radius: 12px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4834d4cc;
+}
